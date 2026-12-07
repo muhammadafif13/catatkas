@@ -10,7 +10,7 @@ android {
     namespace = "com.catatkas.app"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.catatkas.app"
+        applicationId "com.afifdev.catatkas"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 3
